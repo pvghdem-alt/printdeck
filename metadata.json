@@ -1,0 +1,6 @@
+{
+  "name": "PrintDeck — 本機 PDF 批次排序與列印工作台",
+  "description": "專為電腦本機 PDF 檔案設計的批次排序、自訂列印順序、頁碼篩選與雙面補頁列印工作台，所有處理皆於本機瀏覽器完成。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
